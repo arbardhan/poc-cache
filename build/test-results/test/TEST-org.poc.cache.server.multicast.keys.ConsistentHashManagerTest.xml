@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.poc.cache.server.multicast.keys.ConsistentHashManagerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-23T17:57:11.633Z" hostname="DESKTOP-DQH2IT9" time="0.03">
+  <properties/>
+  <testcase name="testConsistentHashingMap" classname="org.poc.cache.server.multicast.keys.ConsistentHashManagerTest" time="0.03"/>
+  <system-out><![CDATA[23:27:11.644 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node host1 to map with hashKey -381952
+23:27:11.644 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node host2 to map with hashKey -331776
+23:27:11.644 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node host3 to map with hashKey 724992
+23:27:11.644 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node host4 to map with hashKey -786432
+23:27:11.646 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node host5 to map with hashKey -39936
+23:27:11.646 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node host6 to map with hashKey 595968
+23:27:11.646 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.649 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, -39936=host5, 595968=host6, 724992=host3]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printKeyNodeMapping => [host5=[gg, dfgdg667866876, fgfh667866876, hh66786ff6876], host4=[dgd, 667866876, 66786f6876, 66786xvsd6876], host6=[fabcdsfsf], host1=[ghfhf667866876, abcdsfsf]]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Removed Node host5 from map with hashKey -39936
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, 595968=host6, 724992=host3]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, 595968=host6, 724992=host3]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, 595968=host6, 724992=host3]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, 595968=host6, 724992=host3]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, 595968=host6, 724992=host3]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printKeyNodeMapping => [host4=[dgd, 667866876, 66786f6876, 66786xvsd6876], host6=[gg, fabcdsfsf, dfgdg667866876, fgfh667866876, hh66786ff6876], host1=[ghfhf667866876, abcdsfsf]]
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - Added Node node12345 to map with hashKey 253952
+23:27:11.654 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printNodeHashSpace => [-786432=host4, -381952=host1, -331776=host2, 253952=node12345, 595968=host6, 724992=host3]
+23:27:11.665 [Test worker] INFO  o.p.c.s.m.h.ConsistentHashManager - printKeyNodeMapping => [host4=[dgd, 667866876, 66786f6876, 66786xvsd6876], host6=[gg, fabcdsfsf, dfgdg667866876, fgfh667866876, hh66786ff6876], host1=[ghfhf667866876, abcdsfsf]]
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
