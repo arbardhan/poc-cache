@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="org.poc.cache.server.storage.StorageUnitTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-01-24T08:31:48.008Z" hostname="DESKTOP-DQH2IT9" time="0.142">
+<testsuite name="org.poc.cache.server.storage.StorageUnitTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-01-24T08:35:35.255Z" hostname="DESKTOP-DQH2IT9" time="0.092">
   <properties/>
-  <testcase name="testGet" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.068"/>
-  <testcase name="testClear" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.003"/>
+  <testcase name="testGet" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.038"/>
+  <testcase name="testClear" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.001"/>
   <testcase name="testContains" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.001"/>
-  <testcase name="testGetPutOperations" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.067"/>
+  <testcase name="testGetPutOperations" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.05"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
