@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="org.poc.cache.server.storage.StorageUnitTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-01-24T05:15:25.004Z" hostname="DESKTOP-DQH2IT9" time="0.08">
+<testsuite name="org.poc.cache.server.storage.StorageUnitTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-01-24T05:21:53.421Z" hostname="DESKTOP-DQH2IT9" time="0.075">
   <properties/>
-  <testcase name="testGet" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.043"/>
-  <testcase name="testClear" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.003"/>
-  <testcase name="testContains" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.003"/>
-  <testcase name="testGetPutOperations" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.027"/>
+  <testcase name="testGet" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.026"/>
+  <testcase name="testClear" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.001"/>
+  <testcase name="testContains" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.001"/>
+  <testcase name="testGetPutOperations" classname="org.poc.cache.server.storage.StorageUnitTest" time="0.044"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
