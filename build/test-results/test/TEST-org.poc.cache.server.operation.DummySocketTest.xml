@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="org.poc.cache.server.operation.DummySocketTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-24T05:31:47.947Z" hostname="DESKTOP-DQH2IT9" time="0.001">
+<testsuite name="org.poc.cache.server.operation.DummySocketTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-24T05:40:18.884Z" hostname="DESKTOP-DQH2IT9" time="0.004">
   <properties/>
-  <testcase name="testDummySocket" classname="org.poc.cache.server.operation.DummySocketTest" time="0.001"/>
+  <testcase name="testDummySocket" classname="org.poc.cache.server.operation.DummySocketTest" time="0.004"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
