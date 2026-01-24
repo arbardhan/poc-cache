@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="org.poc.cache.server.operation.OperationInterceptorTest" tests="2" skipped="2" failures="0" errors="0" timestamp="2026-01-24T06:03:59.154Z" hostname="DESKTOP-DQH2IT9" time="0.002">
+<testsuite name="org.poc.cache.server.operation.OperationInterceptorTest" tests="2" skipped="2" failures="0" errors="0" timestamp="2026-01-24T06:12:39.165Z" hostname="DESKTOP-DQH2IT9" time="0.002">
   <properties/>
-  <testcase name="testIncomingRequestHandling" classname="org.poc.cache.server.operation.OperationInterceptorTest" time="0.0">
+  <testcase name="testIncomingRequestHandling" classname="org.poc.cache.server.operation.OperationInterceptorTest" time="0.001">
     <skipped/>
   </testcase>
-  <testcase name="testOperationRequest" classname="org.poc.cache.server.operation.OperationInterceptorTest" time="0.001">
+  <testcase name="testOperationRequest" classname="org.poc.cache.server.operation.OperationInterceptorTest" time="0.0">
     <skipped/>
   </testcase>
   <system-out><![CDATA[]]></system-out>
